@@ -1,0 +1,19 @@
+# data and patient files
+data/*
+!data/README.md
+*.xls
+*.xlsx
+*.csv
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+anaconda_projects/
+
+# secrets and local files
+.env
+*.key
+.DS_Store
